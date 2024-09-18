@@ -1,6 +1,6 @@
 # MinEventActionTeleport
 
-Teleports the target to a Portal destination. See more information on [Portals](<Portals.md>)
+Teleports the target to a Portal destination. See more information on [Portals](<Portals>)
 
 &nbsp;
 
